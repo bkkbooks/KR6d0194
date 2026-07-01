@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0194/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 禮法華經儀式
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1944.xml
+    old_id: T46n1944
+hash: sha256:0499da921223ff9a9f5abb64144a1c13233ebb2142e42964f03aa8edfdd2ae14
