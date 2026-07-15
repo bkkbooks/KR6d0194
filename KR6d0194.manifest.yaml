@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0194/v1
 canonical_location: https://kanripo.org/bkk/KR6d0194/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 禮法華經儀式
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6d0194_000.yaml, hash: 'sha256:0499da921223ff9a9f5abb64144a1c13233ebb2142e42964f03aa8edfdd2ae14'}
-  - {seq: 1, filename: KR6d0194_001.yaml, hash: 'sha256:8eab7668c0ffa51cc8b0af7be4fe6c7530ace365559be6a00b6703e8c98b99a2'}
+  - {seq: 1, filename: KR6d0194_001.yaml, hash: 'sha256:9982ae61f53dce9123614e109bdaa561f86f4d9e2746fa27fa8bd1d347d8ef5c'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6d0194_000.markers.yaml, hash: 'sha256:8907de01e74415fb74b302e267eaef15b3bc62da44294b0b606e6700d7f9b49a'}
-  - {seq: 1, role: markers, filename: assets/KR6d0194_001.markers.yaml, hash: 'sha256:9f8a35a7979df18e7b8a9ed6db1b6f310253c62eb211c7bfa11344ecc43b8d6a'}
+  - {seq: 1, role: markers, filename: assets/KR6d0194_001.markers.yaml, hash: 'sha256:1dc1d0095799204ec473906ec9c8c91618fa8d5cbc327edec9be5aae93b3d619'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 禮法華經儀式
   type: juan
   level: 1
-hash: sha256:1351663c78d3fe77f2ba5f22be2f9fc8239db10ec8bacf396ffa6515eeeaaf5c
+hash: sha256:7b9a6cf2a33d758e1594d55bbe253f980f616beeda6e73abff4e98c1b739e6f2
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
